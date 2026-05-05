@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: black;
+    min-height: 100vh;
+    line-height: 1.6;
+    text-decoration: none;
+    list-style: none;
+    font-family: "Intel One Mono", monospace;
+    color: #fff;
+}
+
+h1 {
+    text-align: center;
+    padding: 2rem;
+}
+
+h3 {
+    text-align: center;
+    padding: 1rem;
+}
+.hero {
+    display: grid;
+    padding: 5rem 5%;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.hero img {
+    width: 550px;
+}
+
+.hero-text p {
+    text-align: justify;
+}
+
+.content-vid {
+    padding: 5rem 5%;
+    justify-content: center;
+    align-items: center;
+}
+
+.vids-1 {
+    justify-content: center;
+    align-items: center;
+
+}
+
+.content-pictures {
+    padding: 5rem 5%;
+}
+.pics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    place-items: center;
+    gap: 3rem;
+}
+
+.pics-card img {
+    width: 300px;
+}
+
+.pics-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 2rem;
+    padding: 5rem 2rem;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.pics-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    place-items: center;
+    gap: 3rem;
+}
+
+@media (max-width: 768px) {
+
+    .hero {
+        grid-template-columns: 1fr; /* from 2 columns → 1 */
+        text-align: center;
+        gap: 20px;
+    }
+
+    .hero img {
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+
+    .hero-text p {
+        padding: 0 1rem;
+        text-align: justify;
+    }
+
+    .pics {
+        grid-template-columns: 1fr;
+    }
+
+    .pics-2 {
+        grid-template-columns: 1fr;
+    }
+
+    .pics-card img {
+        width: 100%;
+        max-width: 250px;
+    }
+
+    .pics-card {
+        padding: 2rem 1rem;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+        padding: 1rem;
+    }
+
+    h3 {
+        font-size: 1.2rem;
+    }
+}
